@@ -1,0 +1,52 @@
+<wpml-config>
+	<custom-types>
+		<custom-type translate="1">elementor-rshf</custom-type>
+	</custom-types>
+    <elementor-widgets>
+    	<widget name="copyright">
+			<conditions>
+				<condition key="widgetType">copyright</condition>
+			</conditions>
+    		<fields>
+        		<field type="Copyright Text">shortcode</field>
+        		<field type="Copyright: Link">link>url</field>
+    		</fields>
+		</widget>
+		<widget name="header_button">
+			<conditions>
+				<condition key="widgetType">header_button</condition>
+			</conditions>
+    		<fields>
+        		<field type="Header Button: Button Text">header_btn_text</field>
+        		<field type="Header Button: Button Link">header_btn_link>url</field>
+    		</fields>
+		</widget>
+		<widget name="page-title">
+			<conditions>
+				<condition key="widgetType">page-title</condition>
+			</conditions>
+    		<fields>
+        		<field type="RS Page Title: Custom Page Title">custom_page_title</field>
+    		</fields>
+		</widget>
+		<widget name="site-logo">
+			<conditions>
+				<condition key="widgetType">site-logo</condition>
+			</conditions>
+    		<fields>
+        		<field type="RS Site Logo: Custom Caption">caption</field>
+        		<field type="RS Site Logo: Link">link>url</field>
+    		</fields>
+		</widget>
+		<widget name="hfe-site-title">
+			<conditions>
+				<condition key="widgetType">hfe-site-title</condition>
+			</conditions>
+			<fields>
+				<field type="Site Title: Before text">before</field>
+				<field type="Site Title: After text">after</field>
+				<field type="Site Title: Custom link">heading_link>url</field>
+			</fields>
+		</widget>
+	</elementor-widgets>
+</wpml-config>

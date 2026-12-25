@@ -1,0 +1,42 @@
+// grid all css
+
+@import '../../common';
+
+.prelements-blog-grid {
+	.pre-blog-item {
+		.blog-inner-wrap {
+			position: relative;
+		}
+		&.pre-blog-item-list {
+			.blog-inner-wrap {
+				margin-left: 0;
+				margin-right: 0;
+				.rs-list-image{
+					padding-left: 0;
+				}
+			}
+		}
+		.blg-btn-wrap {
+			a {
+				display: inline-flex;
+				align-items: center;
+				gap: 10px;
+				flex-wrap: wrap;
+				svg {
+					width: 20px;
+					height: 20px;
+					path {
+						fill: $primaryColor;
+						transition: $transition;
+					}
+				}
+				i {
+					font-size: 20px;
+					color: $primaryColor;
+					transition: $transition;
+				}
+			}
+		}
+	}
+}
+

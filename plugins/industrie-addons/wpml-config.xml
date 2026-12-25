@@ -1,0 +1,330 @@
+<wpml-config>
+	<custom-types>
+		<custom-type translate="1">rs-headers</custom-type>
+		<custom-type translate="1">portfolios</custom-type>
+		<custom-type translate="1">services</custom-type>
+		<custom-type translate="1">teams</custom-type>
+	</custom-types>
+	<elementor-widgets>
+		<widget name="rs-heading">
+			<conditions>
+				<condition key="widgetType">rs-heading</condition>
+			</conditions>
+			<fields>
+				<field type="RS Heading: Sub Heading Text" editor_type="AREA">subtitle</field>
+				<field type="RS Heading: Heading Text" editor_type="AREA">title</field>
+				<field type="RS Heading: Description" editor_type="VISUAL">content</field>
+			</fields>
+		</widget>
+		<widget name="rsteam">
+			<conditions>
+				<condition key="widgetType">rsteam</condition>
+			</conditions>
+			<fields>
+				<field type="RS Team Grid: Name" editor_type="LINE">title</field>
+				<field type="RS Team Grid: Designation" editor_type="LINE">designation</field>
+				<field type="RS Team Grid: Phone" editor_type="LINE">phone</field>
+				<field type="RS Team Grid: Email Address" editor_type="LINE">email</field>
+				<field type="RS Team Grid: Short Bio" editor_type="AREA">bio</field>
+				<field type="RS Team Grid: Description" editor_type="AREA">popup_description</field>
+			</fields>
+			<fields-in-item items_of="social_icon_list">
+				<field type="RS Team Grid: Social Icons Link" editor_type="LINE" key_of="link">url</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-counter">
+			<conditions>
+				<condition key="widgetType">rs-counter</condition>
+			</conditions>
+			<fields>
+				<field type="RS Counter: Number Suffix" editor_type="LINE">suffix</field>
+				<field type="RS Counter: Number Prefix" editor_type="LINE">prefix</field>
+				<field type="RS Counter: Counter Title" editor_type="LINE">title</field>
+			</fields>
+		</widget>
+		<widget name="rs-service-grid">
+			<conditions>
+				<condition key="widgetType">rs-service-grid</condition>
+			</conditions>
+			<fields>
+				<field type="RS Services Grid: Number" editor_type="LINE">numbering_txt</field>
+				<field type="RS Services Grid: Step Title" editor_type="LINE">numbering_step_title</field>
+				<field type="RS Services Grid: Title" editor_type="LINE">title</field>
+				<field type="RS Services Grid: Title Link" editor_type="LINE">title_link</field>
+				<field type="RS Services Grid: Description" editor_type="AREA">description</field>
+				<field type="RS Services Grid: Button Text" editor_type="LINE">services_btn_text</field>
+				<field type="RS Services Grid: Button Link" editor_type="LINE">services_btn_link</field>
+			</fields>
+		</widget>
+		<widget name="rs-service-slider">
+			<conditions>
+				<condition key="widgetType">rs-service-slider</condition>
+			</conditions>
+			<fields>
+				<field type="RS Service Slider and Grid: Button Text" editor_type="LINE">button_text</field>
+			</fields>
+			<fields-in-item items_of="service_list">
+				<field type="RS Service Slider and Grid: Title" editor_type="LINE">name</field>
+				<field type="RS Service Slider and Grid: Description" editor_type="AREA">description</field>
+				<field type="RS Service Slider and Grid: Number" editor_type="LINE">number</field>
+				<field type="RS Service Slider and Grid: Link" editor_type="LINE" key_of="link">url</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-service-list">
+			<conditions>
+				<condition key="widgetType">rs-service-list</condition>
+			</conditions>
+			<fields-in-item items_of="services_list">
+				<field type="RS Services List: Title" editor_type="LINE">title</field>
+				<field type="RS Services List: Description" editor_type="AREA">description</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-video">
+			<conditions>
+				<condition key="widgetType">rs-video</condition>
+			</conditions>
+			<fields>
+				<field type="RS Video: Video Link" editor_type="LINE">video_link</field>
+				<field type="RS Video: Video Description" editor_type="AREA">description</field>
+			</fields>
+		</widget>
+		<widget name="rs-hotspot">
+			<conditions>
+				<condition key="widgetType">rs-hotspot</condition>
+			</conditions>
+			<fields-in-item items_of="hotspots_list">
+				<field type="RS Hotspot Showcase: Title" editor_type="LINE">name</field>
+				<field type="RS Hotspot Showcase: Description" editor_type="AREA">description</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-gsap-marquee-slide">
+			<conditions>
+				<condition key="widgetType">rs-gsap-marquee-slide</condition>
+			</conditions>
+			<fields>
+				<field type="RS Marquee Logo & Text Slider: Marquee Text" editor_type="LINE">marquee_text</field>
+			</fields>
+		</widget>
+		<widget name="rsprice">
+			<conditions>
+				<condition key="widgetType">rsprice</condition>
+			</conditions>
+			<fields>
+				<field type="RS Pricing Table: Title" editor_type="LINE">title</field>
+				<field type="RS Pricing Table: Price" editor_type="LINE">price</field>
+				<field type="RS Pricing Table: Period" editor_type="LINE">period</field>
+				<field type="RS Pricing Table: Heading Watermark" editor_type="LINE">heading_watermark</field>
+				<field type="RS Pricing Table: Description" editor_type="AREA">short_desc</field>
+				<field type="RS Pricing Table: Title" editor_type="AREA">features_title</field>
+				<field type="RS Pricing Table: Button Text" editor_type="LINE">button_text</field>
+				<field type="RS Pricing Table: Button Link" editor_type="LINE" key_of="link">url</field>
+				<field type="RS Pricing Table: Button Bottom Text" editor_type="LINE">btn_bottom_text_</field>
+				<field type="RS Pricing Table: Badge Text" editor_type="LINE">badge_text</field>
+			</fields>
+			<fields-in-item items_of="features_list">
+				<field type="RS Pricing Table: Feature Text" editor_type="LINE">text</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-pricing-switcher">
+			<conditions>
+				<condition key="widgetType">rs-pricing-switcher</condition>
+			</conditions>
+			<fields>
+				<field type="RS Pricing Switcher: Monthly Text" editor_type="LINE">monthly_title</field>
+				<field type="RS Pricing Switcher: Yearly Text" editor_type="LINE">yearly_title</field>
+			</fields>
+			<fields-in-item items_of="price_list">
+				<field type="RS Pricing Switcher: Title" editor_type="LINE">plan_title</field>
+				<field type="RS Pricing Switcher: Badge Text" editor_type="LINE">badge</field>
+				<field type="RS Pricing Switcher: Feature Title" editor_type="LINE">feature_title</field>
+				<field type="RS Pricing Switcher: Button Text" editor_type="LINE">button_text</field>
+				<field type="RS Pricing Switcher: Monthly Intro Text" editor_type="LINE">intro_monthly</field>
+				<field type="RS Pricing Switcher: Monthly Price" editor_type="LINE">price_monthly</field>
+				<field type="RS Pricing Switcher: Monthly Duration" editor_type="LINE">duration_text_monthly</field>
+				<field type="RS Pricing Switcher: Monthly Description" editor_type="AREA">desc_monthly</field>
+				<field type="RS Pricing Switcher: Monthly Features" editor_type="LINE">features_monthly</field>
+				<field type="RS Pricing Switcher: Monthly Button Link" editor_type="LINE" key_of="button_link_monthly">url</field>
+				<field type="RS Pricing Switcher: Yearly Intro Text" editor_type="LINE">intro_yearly</field>
+				<field type="RS Pricing Switcher: Yearly Price" editor_type="LINE">price_yearly</field>
+				<field type="RS Pricing Switcher: Yearly Duration" editor_type="LINE">duration_text_yearly</field>
+				<field type="RS Pricing Switcher: Yearly Description" editor_type="AREA">desc_yearly</field>
+				<field type="RS Pricing Switcher: Yearly Features" editor_type="LINE">features_yearly</field>
+				<field type="RS Pricing Switcher: Monthly Button Link" editor_type="LINE" key_of="button_link_yearly">url</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-button">
+			<conditions>
+				<condition key="widgetType">rs-button</condition>
+			</conditions>
+			<fields>
+				<field type="RS Button: Button Text" editor_type="LINE">btn_text</field>
+				<field type="RS Button: Button Link" editor_type="LINE" key_of="btn_link">url</field>
+			</fields>
+		</widget>
+		<widget name="rs-logo">
+			<conditions>
+				<condition key="widgetType">rs-logo</condition>
+			</conditions>
+			<fields-in-item items_of="logo_list">
+				<field type="RS Logo Showcase: Brand Name" editor_type="LINE">name</field>
+				<field type="RS Logo Showcase: Brand Name" editor_type="AREA">description</field>
+			</fields-in-item>
+		</widget>
+		<widget name="prelements-blog-gird">
+			<conditions>
+				<condition key="widgetType">prelements-blog-gird</condition>
+			</conditions>
+			<fields>
+				<field type="RS Latest Blog Grid: Read Time Text" editor_type="LINE">read__time</field>
+				<field type="RS Latest Blog Grid: Button" editor_type="LINE">btn_text_uni</field>
+			</fields>
+		</widget>
+		<widget name="prelements-blog-slider">
+			<conditions>
+				<condition key="widgetType">prelements-blog-slider</condition>
+			</conditions>
+			<fields>
+				<field type="RS Latest Blog Slider: Read Time Text" editor_type="LINE">read__time</field>
+			</fields>
+		</widget>
+		<widget name="rs-social-icons">
+			<conditions>
+				<condition key="widgetType">rs-social-icons</condition>
+			</conditions>
+			<fields>
+				<field type="RS Social Icons: Social Title" editor_type="LINE">social_title</field>
+			</fields>
+			<fields-in-item items_of="social_list">
+				<field type="RS Social Icons: Social Text" editor_type="LINE">social_text</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-testimonial-slider">
+			<conditions>
+				<condition key="widgetType">rs-testimonial-slider</condition>
+			</conditions>
+			<fields-in-item items_of="testi_list">
+				<field type="RS Testimonial Slider: Name" editor_type="LINE">name</field>
+				<field type="RS Testimonial Slider: Description" editor_type="AREA">description</field>
+				<field type="RS Testimonial Slider: Designation" editor_type="LINE">designation</field>
+				<field type="RS Testimonial Slider: Title" editor_type="LINE">title</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-accordions-custom">
+			<conditions>
+				<condition key="widgetType">rs-accordions-custom</condition>
+			</conditions>
+			<fields-in-item items_of="accordion_list">
+				<field type="RS Accordion: Name" editor_type="LINE">name</field>
+				<field type="RS Accordion: Step Title" editor_type="LINE">step_title</field>
+				<field type="RS Accordion: Content" editor_type="VISUAL">description</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rswork-process">
+			<conditions>
+				<condition key="widgetType">rswork-process</condition>
+			</conditions>
+			<fields-in-item items_of="history_list">
+				<field type="RS Work Process: Work Title" editor_type="LINE">work_process_title</field>
+				<field type="RS Work Process: Number Title" editor_type="LINE">number_title</field>
+				<field type="RS Work Process: Description" editor_type="AREA">description</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-tab-advanced">
+			<conditions>
+				<condition key="widgetType">rs-tab-advanced</condition>
+			</conditions>
+			<fields-in-item items_of="tabs">
+				<field type="RS Advance Tab: Title & Description" editor_type="LINE">tab_title</field>
+				<field type="RS Advance Tab: Title" editor_type="LINE">tab_content_title</field>
+				<field type="RS Advance Tab: List Content" editor_type="VISUAL">tab_content</field>
+				<field type="RS Advance Tab: List Content" editor_type="AREA">tab_list_content</field>
+				<field type="RS Advance Tab: Button Text" editor_type="LINE">tab_content_btn</field>
+				<field type="RS Advance Tab: Button Link" editor_type="LINE" key_of="tab_content_btn_link">url</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-project-information">
+			<conditions>
+				<condition key="widgetType">rs-project-information</condition>
+			</conditions>
+			<fields-in-item items_of="features_list">
+				<field type="RS Project Information: Client Title" editor_type="LINE">client_title</field>
+				<field type="RS Project Information: Client Text" editor_type="LINE">client_text</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-company-slogan">
+			<conditions>
+				<condition key="widgetType">rs-company-slogan</condition>
+			</conditions>
+			<fields>
+				<field type="RS Company Slogan: Video Button Link" editor_type="LINE">video_btn_link</field>
+				<field type="RS Company Slogan: Button Link" editor_type="LINE" key_of="btn_link">url</field>
+				<field type="RS Company Slogan: Slogan Text" editor_type="LINE">slogan_text</field>
+			</fields>
+		</widget>
+		<widget name="rs-marquee-logo-slider">
+			<conditions>
+				<condition key="widgetType">rs-marquee-logo-slider</condition>
+			</conditions>
+			<fields-in-item items_of="marquee_list">
+				<field type="RS Marquee Logo & Text Slider: Marquee Text" editor_type="LINE">marquee_text</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-iconbox">
+			<conditions>
+				<condition key="widgetType">rs-iconbox</condition>
+			</conditions>
+			<fields>
+				<field type="RS Icon Box: Box Title" editor_type="LINE">title</field>
+				<field type="RS Icon Box: Box Text" editor_type="AREA">text</field>
+			</fields>
+		</widget>
+		<widget name="rs-progress">
+			<conditions>
+				<condition key="widgetType">rs-progress</condition>
+			</conditions>
+			<fields>
+				<field type="RS Progress Bar: Title Text" editor_type="LINE">rs_progress_inner_text</field>
+			</fields>
+		</widget>
+		<widget name="rs-contact-box">
+			<conditions>
+				<condition key="widgetType">rs-contact-box</condition>
+			</conditions>
+			<fields-in-item items_of="tabs">
+				<field type="RS Contact Box: Label" editor_type="LINE">contact_label</field>
+				<field type="RS Contact Box: Content" editor_type="AREA">tab_content</field>
+				<field type="RS Contact Box: Button Link" editor_type="LINE" key_of="btn_link">url</field>
+				<field type="RS Contact Box: Email" editor_type="LINE">contact_label_email</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rs-award-widget">
+			<conditions>
+				<condition key="widgetType">rs-award-widget</condition>
+			</conditions>
+			<fields>
+				<field title="RS Award Widget: Logo Title" editor_type="LINE">logo_title</field>
+				<field title="RS Award Widget: Logo Subtitle Title" editor_type="LINE">logo_subtitle_title</field>
+				<field title="RS Award Widget: Year Title" editor_type="LINE">year_title</field>
+				<field title="RS Award Widget: Watermark Text" editor_type="LINE">watermark_text</field>
+				<field title="RS Award Widget: Award Title" editor_type="LINE">award_title</field>
+			</fields>
+		</widget>
+		<widget name="rs-chart">
+			<conditions>
+				<condition key="widgetType">rs-chart</condition>
+			</conditions>
+			<fields-in-item items_of="pie_list">
+				<field title="RS Pie Chart: Name" editor_type="LINE">name</field>
+			</fields-in-item>
+		</widget>
+		<widget name="rsbrochures">
+			<conditions>
+				<condition key="widgetType">rsbrochures</condition>
+			</conditions>
+			<fields-in-item items_of="brochures_list">
+				<field title="RS Brochures: Text" editor_type="LINE">text</field>
+				<field title="RS Brochures: Link" editor_type="LINE" key_of="brochures_list_link">url</field>
+			</fields-in-item>
+		</widget>
+	</elementor-widgets>
+</wpml-config>
